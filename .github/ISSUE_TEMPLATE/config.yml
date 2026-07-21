@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 公开讨论与使用问答
+    url: https://github.com/orgs/YunLeFun/discussions
+    about: 不确定是否属于缺陷，或需要使用帮助时，请先在 Discussions 中交流。
+  - name: 💡 产品想法与建议讨论
+    url: https://github.com/orgs/YunLeFun/discussions/categories/ideas
+    about: 方案尚不明确时，可以先发起公开讨论。
